@@ -6,6 +6,24 @@ Um projeto de demonstração de **Skeleton Loading** (carregamento com esqueleto
 
 Este projeto demonstra a técnica de **Skeleton Loading**, que é uma forma moderna de melhorar a percepção de desempenho de uma aplicação web. Em vez de mostrar uma tela em branco ou um spinner genérico, o skeleton loading exibe uma estrutura similar ao conteúdo final, criando uma experiência mais fluida e profissional.
 
+  ## ✨ Demonstração / Deploy
+
+- **Deploy (Netlify)**: 
+
+## 📸 Capturas     
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/89ac6abd-54d6-4689-93ef-8aea29d793b5" /> 
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/128c05d0-b046-425b-a618-03cea1962a3a" />
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/0b698026-cdf2-47ca-981c-b49e3ea04387" />
+<img width="1460" height="895" alt="image" src="https://github.com/user-attachments/assets/e9542966-079c-41b3-87c6-442af134c2e7" />
+<img width="1485" height="915" alt="image" src="https://github.com/user-attachments/assets/46359b59-2b49-4df4-814d-9fd73860ff5f" />
+<img width="1697" height="892" alt="image" src="https://github.com/user-attachments/assets/c64ed0c6-fd98-4f5f-ac50-c4e415af4f68" />
+
+
+
+
+
+
+
 ## ✨ Funcionalidades
 
 - 🎨 Interface moderna com tema escuro e gradientes
@@ -160,3 +178,4 @@ Projeto desenvolvido como demonstração de técnicas de UX/UI modernas.
 ---
 
 **Dica**: Para uma experiência ainda melhor, conecte este projeto a uma API real e substitua o `setTimeout` por uma chamada `fetch()` ou `axios()`!
+
