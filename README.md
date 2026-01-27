@@ -8,7 +8,7 @@ Este projeto demonstra a técnica de **Skeleton Loading**, que é uma forma mode
 
   ## ✨ Demonstração / Deploy
 
-- **Deploy (Netlify)**: 
+- **Deploy (Netlify)**: https://skeleton-grid.netlify.app/
 
 ## 📸 Capturas     
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/89ac6abd-54d6-4689-93ef-8aea29d793b5" /> 
@@ -178,4 +178,5 @@ Projeto desenvolvido como demonstração de técnicas de UX/UI modernas.
 ---
 
 **Dica**: Para uma experiência ainda melhor, conecte este projeto a uma API real e substitua o `setTimeout` por uma chamada `fetch()` ou `axios()`!
+
 
